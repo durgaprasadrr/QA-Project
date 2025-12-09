@@ -1,0 +1,6 @@
+TestCaseID,Module,TestScenario,Steps,ExpectedResult
+EC01,Product Listing,Verify product list loads,"Open product page","Products should load with correct details"
+EC02,Cart,Verify add to cart,"Click add to cart","Item added to cart"
+EC03,Cart,Verify cart total updates,"Add product to cart","Total amount updates correctly"
+EC04,Checkout,Verify checkout flow,"Enter details and proceed","Order placed successfully"
+EC05,Login,Verify login with invalid credentials,"Enter invalid password","Error message should display"

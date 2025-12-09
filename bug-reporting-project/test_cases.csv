@@ -1,0 +1,5 @@
+TestCaseID,Module,TestScenario,Steps,ExpectedResult
+TC01,Login,Valid Login,"Enter valid credentials and submit","User logs in successfully"
+TC02,Login,Invalid Login,"Enter wrong password and submit","Error message should appear"
+TC05,Cart,Quantity Update,"Add item and increase quantity","Quantity increases correctly"
+TC10,Checkout,Valid Payment,"Enter valid payment details","Order placed successfully"

@@ -1,0 +1,9 @@
+BugID,Module,Severity,Priority,Summary,StepsToReproduce,ExpectedResult,ActualResult,Status
+1,Login,High,High,Login fails with valid credentials,"1. Open login page
+2. Enter valid credentials
+3. Click Login","User should log in","Error: Invalid credentials",Open
+2,Cart,Medium,High,Cart not updating quantity,"1. Add item to cart
+2. Increase quantity","Quantity should update","Quantity remains same",Open
+3,Checkout,Critical,High,Payment gateway fails,"1. Proceed to checkout
+2. Enter card details
+3. Click Pay","Payment should be processed","500 Internal Server Error",Open

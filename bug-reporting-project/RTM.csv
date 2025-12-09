@@ -1,0 +1,4 @@
+RequirementID,RequirementDescription,TestCaseID,TestCaseDescription
+REQ1,User should log in with valid credentials,TC01,Verify login with valid credentials
+REQ2,User should update cart items,TC05,Verify cart quantity update
+REQ3,User should successfully checkout,TC10,Verify checkout with valid payment details

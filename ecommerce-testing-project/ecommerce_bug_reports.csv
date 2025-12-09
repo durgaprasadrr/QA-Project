@@ -1,0 +1,4 @@
+BugID,Module,Severity,Priority,Summary,StepsToReproduce,ExpectedResult,ActualResult,Status
+101,Product Listing,High,High,Products not loading,"Open product page","Products should load","Page blank",Open
+102,Cart,Medium,High,Cart total incorrect,"Add 2 items","Total calculated correctly","Total incorrect",Open
+103,Checkout,Critical,High,Checkout fails,"Proceed to checkout","Order should be created","Error: Payment failed",Open
